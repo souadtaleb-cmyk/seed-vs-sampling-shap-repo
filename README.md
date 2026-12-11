@@ -1,4 +1,4 @@
-# Seed or sample? Seed variation versus training-sample variation in SHAP explanations of tree ensembles
+# Seed and sample variance in SHAP rankings of tree ensembles
 
 Code and results for the paper on the stability of SHAP explanations when a clinical prediction model is retrained.
 The experiments compare two sources of change in a retrained model while holding the explained rows and the training size fixed:
