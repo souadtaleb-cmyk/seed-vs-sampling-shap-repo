@@ -1,0 +1,125 @@
+[skip] MammoMass: n=961, p=5, minorité=445 (sous les seuils)
+[!] Parkinsons non chargé : 'DataFrame' object has no attribute 'dtype'
+[skip] Vertebral: n=310, p=6, minorité=150 (sous les seuils)
+[!] DR_Debrecen non chargé : 'DataFrame' object has no attribute 'dtype'
+[skip] mammography: n=11183, p=6, minorité=260 (sous les seuils)
+
+18 jeux chargés dont 12 NOUVEAUX (confirmatoires) : ['Pima', 'Heart', 'BreastCancer', 'Hepatitis', 'Cervical', 'Arrhythmia', 'ILPD', 'CKD', 'HeartFailure', 'EarlyDiabetes', 'ThoracicSurgery', 'BreastCancerOrig', 'BreastCancerLjubljana', 'Cardiotocography', 'SPECT', 'SPECTF', 'sick', 'hypothyroid']
+
+Pima                   XGB   n=  768 p=  8 | SHAP Spearman seed=0.922 samp=0.921 d=+0.001 | 34s
+Pima                   LGBM  n=  768 p=  8 | SHAP Spearman seed=0.952 samp=0.938 d=+0.014 | 44s
+Pima                   RF    n=  768 p=  8 | SHAP Spearman seed=0.931 samp=0.948 d=-0.016 | 158s
+Pima                   ET    n=  768 p=  8 | SHAP Spearman seed=0.960 samp=0.952 d=+0.009 | 288s
+Heart                  XGB   n=  303 p= 13 | SHAP Spearman seed=0.969 samp=0.844 d=+0.125 | 33s
+Heart                  LGBM  n=  303 p= 13 | SHAP Spearman seed=0.955 samp=0.841 d=+0.113 | 40s
+Heart                  RF    n=  303 p= 13 | SHAP Spearman seed=0.963 samp=0.900 d=+0.063 | 152s
+Heart                  ET    n=  303 p= 13 | SHAP Spearman seed=0.988 samp=0.946 d=+0.042 | 151s
+BreastCancer           XGB   n=  569 p= 30 | SHAP Spearman seed=0.914 samp=0.835 d=+0.079 | 79s
+BreastCancer           LGBM  n=  569 p= 30 | SHAP Spearman seed=0.937 samp=0.865 d=+0.073 | 98s
+BreastCancer           RF    n=  569 p= 30 | SHAP Spearman seed=0.953 samp=0.957 d=-0.004 | 254s
+BreastCancer           ET    n=  569 p= 30 | SHAP Spearman seed=0.965 samp=0.975 d=-0.010 | 277s
+Hepatitis              XGB   n=  155 p= 19 | SHAP Spearman seed=0.958 samp=0.804 d=+0.154 | 41s
+Hepatitis              LGBM  n=  155 p= 19 | SHAP Spearman seed=0.950 samp=0.796 d=+0.154 | 47s
+Hepatitis              RF    n=  155 p= 19 | SHAP Spearman seed=0.936 samp=0.872 d=+0.064 | 152s
+Hepatitis              ET    n=  155 p= 19 | SHAP Spearman seed=0.962 samp=0.806 d=+0.156 | 154s
+Cervical               XGB   n=  858 p= 30 | SHAP Spearman seed=0.963 samp=0.871 d=+0.092 | 78s
+Cervical               LGBM  n=  858 p= 30 | SHAP Spearman seed=0.967 samp=0.896 d=+0.071 | 113s
+Cervical               RF    n=  858 p= 30 | SHAP Spearman seed=0.970 samp=0.909 d=+0.060 | 364s
+Cervical               ET    n=  858 p= 30 | SHAP Spearman seed=0.984 samp=0.924 d=+0.060 | 643s
+Arrhythmia             XGB   n=  452 p=262 | SHAP Spearman seed=0.896 samp=0.825 d=+0.071 | 42s
+Arrhythmia             LGBM  n=  452 p=262 | SHAP Spearman seed=0.933 samp=0.883 d=+0.050 | 33s
+Arrhythmia             RF    n=  452 p=262 | SHAP Spearman seed=0.928 samp=0.905 d=+0.024 | 68s
+Arrhythmia             ET    n=  452 p=262 | SHAP Spearman seed=0.942 samp=0.914 d=+0.028 | 152s
+ILPD                   XGB   n=  583 p= 10 | SHAP Spearman seed=0.924 samp=0.673 d=+0.251 | 33s
+ILPD                   LGBM  n=  583 p= 10 | SHAP Spearman seed=0.888 samp=0.665 d=+0.223 | 51s
+ILPD                   RF    n=  583 p= 10 | SHAP Spearman seed=0.942 samp=0.857 d=+0.085 | 156s
+ILPD                   ET    n=  583 p= 10 | SHAP Spearman seed=0.949 samp=0.770 d=+0.178 | 261s
+CKD                    XGB   n=  400 p= 25 | SHAP Spearman seed=0.953 samp=0.906 d=+0.047 | 57s
+CKD                    LGBM  n=  400 p= 25 | SHAP Spearman seed=0.967 samp=0.896 d=+0.070 | 75s
+CKD                    RF    n=  400 p= 25 | SHAP Spearman seed=0.974 samp=0.970 d=+0.004 | 212s
+CKD                    ET    n=  400 p= 25 | SHAP Spearman seed=0.979 samp=0.976 d=+0.002 | 212s
+HeartFailure           XGB   n=  299 p= 12 | SHAP Spearman seed=0.977 samp=0.917 d=+0.060 | 31s
+HeartFailure           LGBM  n=  299 p= 12 | SHAP Spearman seed=0.972 samp=0.919 d=+0.054 | 38s
+HeartFailure           RF    n=  299 p= 12 | SHAP Spearman seed=0.962 samp=0.930 d=+0.033 | 122s
+HeartFailure           ET    n=  299 p= 12 | SHAP Spearman seed=0.959 samp=0.814 d=+0.146 | 138s
+EarlyDiabetes          XGB   n=  520 p= 16 | SHAP Spearman seed=0.957 samp=0.857 d=+0.101 | 39s
+EarlyDiabetes          LGBM  n=  520 p= 16 | SHAP Spearman seed=0.955 samp=0.835 d=+0.119 | 53s
+EarlyDiabetes          RF    n=  520 p= 16 | SHAP Spearman seed=0.976 samp=0.943 d=+0.034 | 161s
+EarlyDiabetes          ET    n=  520 p= 16 | SHAP Spearman seed=0.980 samp=0.926 d=+0.054 | 166s
+ThoracicSurgery        XGB   n=  470 p= 24 | SHAP Spearman seed=0.977 samp=0.866 d=+0.111 | 55s
+ThoracicSurgery        LGBM  n=  470 p= 24 | SHAP Spearman seed=0.987 samp=0.909 d=+0.078 | 75s
+ThoracicSurgery        RF    n=  470 p= 24 | SHAP Spearman seed=0.966 samp=0.850 d=+0.116 | 253s
+ThoracicSurgery        ET    n=  470 p= 24 | SHAP Spearman seed=0.990 samp=0.833 d=+0.158 | 375s
+BreastCancerOrig       XGB   n=  699 p=  9 | SHAP Spearman seed=0.939 samp=0.867 d=+0.072 | 28s
+BreastCancerOrig       LGBM  n=  699 p=  9 | SHAP Spearman seed=0.957 samp=0.843 d=+0.114 | 40s
+BreastCancerOrig       RF    n=  699 p=  9 | SHAP Spearman seed=0.965 samp=0.950 d=+0.016 | 107s
+BreastCancerOrig       ET    n=  699 p=  9 | SHAP Spearman seed=0.937 samp=0.944 d=-0.007 | 115s
+BreastCancerLjubljana  XGB   n=  286 p= 31 | SHAP Spearman seed=0.979 samp=0.898 d=+0.082 | 83s
+BreastCancerLjubljana  LGBM  n=  286 p= 31 | SHAP Spearman seed=0.978 samp=0.910 d=+0.068 | 75s
+BreastCancerLjubljana  RF    n=  286 p= 31 | SHAP Spearman seed=0.978 samp=0.895 d=+0.083 | 294s
+BreastCancerLjubljana  ET    n=  286 p= 31 | SHAP Spearman seed=0.988 samp=0.905 d=+0.083 | 305s
+Cardiotocography       XGB   n= 2126 p= 21 | SHAP Spearman seed=0.973 samp=0.948 d=+0.025 | 147s
+Cardiotocography       LGBM  n= 2126 p= 21 | SHAP Spearman seed=0.970 samp=0.936 d=+0.034 | 239s
+Cardiotocography       RF    n= 2126 p= 21 | SHAP Spearman seed=0.989 samp=0.986 d=+0.003 | 477s
+Cardiotocography       ET    n= 2126 p= 21 | SHAP Spearman seed=0.986 samp=0.983 d=+0.003 | 1202s
+SPECT                  XGB   n=  267 p= 22 | SHAP Spearman seed=0.964 samp=0.723 d=+0.241 | 65s
+SPECT                  LGBM  n=  267 p= 22 | SHAP Spearman seed=0.942 samp=0.693 d=+0.249 | 73s
+SPECT                  RF    n=  267 p= 22 | SHAP Spearman seed=0.944 samp=0.781 d=+0.164 | 234s
+SPECT                  ET    n=  267 p= 22 | SHAP Spearman seed=0.971 samp=0.755 d=+0.216 | 275s
+SPECTF                 XGB   n=  267 p= 44 | SHAP Spearman seed=0.873 samp=0.616 d=+0.257 | 122s
+SPECTF                 LGBM  n=  267 p= 44 | SHAP Spearman seed=0.887 samp=0.643 d=+0.244 | 138s
+SPECTF                 RF    n=  267 p= 44 | SHAP Spearman seed=0.875 samp=0.797 d=+0.077 | 375s
+SPECTF                 ET    n=  267 p= 44 | SHAP Spearman seed=0.920 samp=0.827 d=+0.093 | 372s
+sick                   XGB   n= 3000 p= 30 | SHAP Spearman seed=0.958 samp=0.932 d=+0.026 | 119s
+sick                   LGBM  n= 3000 p= 30 | SHAP Spearman seed=0.964 samp=0.937 d=+0.027 | 202s
+sick                   RF    n= 3000 p= 30 | SHAP Spearman seed=0.985 samp=0.965 d=+0.020 | 560s
+sick                   ET    n= 3000 p= 30 | SHAP Spearman seed=0.992 samp=0.976 d=+0.016 | 2988s
+hypothyroid            XGB   n= 3000 p= 30 | SHAP Spearman seed=0.967 samp=0.937 d=+0.030 | 107s
+hypothyroid            LGBM  n= 3000 p= 30 | SHAP Spearman seed=0.941 samp=0.935 d=+0.006 | 172s
+hypothyroid            RF    n= 3000 p= 30 | SHAP Spearman seed=0.981 samp=0.968 d=+0.013 | 468s
+hypothyroid            ET    n= 3000 p= 30 | SHAP Spearman seed=0.991 samp=0.967 d=+0.024 | 3128s
+
+==========================================================================================
+HYPOTHESE PRIMAIRE (fixée avant le calcul) : sur les jeux NOUVEAUX, SHAP (TreeExplainer), Spearman,
+moyenne des 4 modèles par jeu : la stabilité entre seeds est supérieure à la stabilité entre échantillons.
+Test : Wilcoxon apparié unilatéral sur les jeux (un seul test primaire, pas de correction).
+  jeux = 12 | delta Spearman moyen = +0.088 [IC95% bootstrap +0.051, +0.127] | delta>0 dans 12/12 jeux | p = 0.0002
+=> PRIMAIRE : CONFIRMEE
+
+SECONDAIRES (SHAP, jeux nouveaux), Holm sur 8 tests (4 modèles x 2 métriques) :
+  XGB   dS: moyenne +0.109, positif 12/12, p brut=0.0002, p Holm=0.0020
+  XGB   dJ: moyenne +0.163, positif 11/12, p brut=0.0005, p Holm=0.0020
+  LGBM  dS: moyenne +0.107, positif 12/12, p brut=0.0002, p Holm=0.0020
+  LGBM  dJ: moyenne +0.174, positif 12/12, p brut=0.0002, p Holm=0.0020
+  RF    dS: moyenne +0.054, positif 12/12, p brut=0.0002, p Holm=0.0020
+  RF    dJ: moyenne +0.070, positif 9/12, p brut=0.0105, p Holm=0.0210
+  ET    dS: moyenne +0.080, positif 11/12, p brut=0.0012, p Holm=0.0037
+  ET    dJ: moyenne +0.113, positif 8/12, p brut=0.0134, p Holm=0.0210
+
+AUTRE EXPLICATION (importance par permutation, jeux nouveaux avec p<=60), Spearman, moyenne des modèles :
+  jeux = 12 | delta moyen = +0.114 [+0.076, +0.157] | positif 12/12 | p = 0.0002
+
+TOUS JEUX CONFONDUS (6 exploratoires inclus), SHAP, Spearman, moyenne des modèles :
+  jeux = 18 | delta moyen = +0.079 | positif 18/18 | p = 0.0000
+
+PAR JEU (SHAP, Spearman, moyenne des modèles) :
+                              S_seed  S_samp     dS     dJ
+dataset               explor                              
+Arrhythmia            True     0.925   0.882  0.043  0.175
+BreastCancer          True     0.942   0.908  0.035  0.103
+BreastCancerLjubljana False    0.981   0.902  0.079  0.272
+BreastCancerOrig      False    0.950   0.901  0.049  0.079
+CKD                   False    0.968   0.937  0.031 -0.012
+Cardiotocography      False    0.980   0.963  0.016  0.026
+Cervical              True     0.971   0.900  0.071 -0.027
+EarlyDiabetes         False    0.967   0.890  0.077  0.131
+Heart                 True     0.969   0.883  0.086  0.165
+HeartFailure          False    0.968   0.895  0.073  0.143
+Hepatitis             True     0.951   0.819  0.132  0.257
+ILPD                  False    0.926   0.741  0.184  0.149
+Pima                  True     0.941   0.940  0.002 -0.013
+SPECT                 False    0.955   0.738  0.217  0.222
+SPECTF                False    0.889   0.721  0.168  0.237
+ThoracicSurgery       False    0.980   0.864  0.115  0.225
+hypothyroid           False    0.970   0.952  0.018  0.091
+sick                  False    0.975   0.952  0.022 -0.004
